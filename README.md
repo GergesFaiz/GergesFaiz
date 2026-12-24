@@ -1,53 +1,51 @@
-# Gerges Faiz
-### Flutter Developer | Cross-Platform Mobile Apps (iOS & Android)
+# Gerges Faiz Fawzi
+### Full-Stack .NET Developer | C#, ASP.NET Core, EF Core, PostgreSQL | Flutter
 
-📍 Cairo, Egypt · Open to junior Flutter roles in Egypt and Saudi Arabia · Available immediately
+📍 Cairo, Egypt · Founder of NovIQ Software · Open to .NET, backend and full-stack roles (on-site, hybrid or remote)
 
-[LinkedIn](https://www.linkedin.com/in/gerges-faiz-4133431b5) · [Email](mailto:gergesfaiz3@gmail.com)
+[Portfolio](https://gerges-faiz.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gerges-faiz-4133431b5) · [Email](mailto:gergesfaiz3@gmail.com)
 
-## About Me
+## About me
 
-Flutter developer with a BSc in Computer Science & AI from MTI University. I build cross-platform mobile apps with clean architecture, solid state management, and well-tested code. Completed the Flutter Development Diploma at Route IT Training Center and was recognized as a Top Achiever (2026).
+Full-stack .NET developer with 2+ years building and delivering business systems for real clients. I build REST APIs with C#, ASP.NET Core and Entity Framework Core on PostgreSQL and SQL Server, with JWT and role-based security, unit and integration tests, and Docker, and I build the Flutter desktop and mobile apps on top of them. B.Sc. in Computer Science & AI from MTI University.
 
-## Flutter Projects
+## Production work (private client and product code)
+
+| Project | Stack | What it does |
+|---|---|---|
+| **Timsah ERP** | .NET 9, ASP.NET Core, EF Core, PostgreSQL, xUnit, Flutter | ERP for a wires & hoses manufacturer: inventory, purchasing, sales, manufacturing, treasury, 7 user roles. Migrated 232 tables from the legacy Firebird system. Offline sales-rep Android app with sync. |
+| **Fatorgi Server** | .NET 10, ASP.NET Core, EF Core, PostgreSQL, Docker | Backend for Fatorgi, a POS & invoicing SaaS for Egyptian shops: JWT with rotating refresh tokens, Ed25519-signed offline licenses, Paymob subscriptions, integration tests on real PostgreSQL. |
+| **Fatorgi** | Flutter, Windows | Offline POS & invoicing app, published on the Microsoft Store. |
+| **Library Cashier** | Flutter, SQLite | Offline Windows POS for a stationery shop: sales, purchases, returns, stock alerts. |
+
+Code for these is private; I'm happy to walk through the architecture in an interview.
+
+## Public projects
 
 | Project | Stack | Highlights |
 |---|---|---|
-| [E-Commerce App](https://github.com/GergesFaiz/e_commerce_app) | Flutter, REST API, Clean Architecture | Full shopping flow (listings, cart, checkout, orders), 49 unit and widget tests |
-| [MoviesApp](https://github.com/GergesFaiz/movies) | Flutter, BLoC, Retrofit, Firebase Auth, FCM | TMDB API with 10+ endpoints, push notifications, built by a team of 4 across 4 Agile sprints |
-| [News App](https://github.com/GergesFaiz/news) | Flutter, BLoC, Dio, Hive | Real-time news from 5+ sources, offline caching, category filtering |
-| [Qiblaa](https://github.com/GergesFaiz/qiblaa) | Flutter, BLoC, Localization | Quran, Hadith, Azkar, Sebha and Radio, Arabic/English, dynamic themes |
-| [Solar System 3D](https://github.com/GergesFaiz/Solar_System_3D) | Flutter, model_viewer_plus | Interactive 3D planets with rotate and zoom |
-| [Online Exam App](https://github.com/GergesFaiz/online_exam_app) | Flutter, REST API | Quizzes by subject with live API categories and real-time results |
+| [task-manager-jwt-api](https://github.com/GergesFaiz/task-manager-jwt-api) | Java 17, Spring Boot 3, JWT, Docker | Secure REST API with MongoDB audit log and GitHub Actions CI |
+| [E-Commerce App](https://github.com/GergesFaiz/e_commerce_app) | Flutter, REST API, Clean Architecture | Full shopping flow, 54 unit & widget tests |
+| [MoviesApp](https://github.com/GergesFaiz/movies) | Flutter, BLoC, Retrofit, Firebase | TMDB API, push notifications, team of 4 in Agile sprints |
+| [News App](https://github.com/GergesFaiz/news) | Flutter, BLoC, Dio, Hive | Offline caching, 5+ sources |
+| [Qiblaa](https://github.com/GergesFaiz/qiblaa) | Flutter, BLoC, Localization | Quran, Hadith, Azkar, Arabic/English |
 
-## Tech Stack
+## Tech stack
 
 | Area | Technologies |
 |---|---|
-| Language | Dart |
-| Framework | Flutter, Material Design, Responsive UI, Localization |
-| State management | BLoC/Cubit, Provider, Riverpod |
-| Architecture | Clean Architecture, MVVM, MVC, SOLID |
-| Networking | REST APIs, Retrofit, Dio, JSON |
-| Firebase | Auth, Cloud Messaging (FCM), Firestore, Analytics |
-| Local storage | Hive, shared_preferences |
-| Testing | Unit tests, Widget tests (60+ across my repositories) |
-| Tools | Git, GitHub, Jira, Postman, Android Studio, VS Code, Agile/Scrum |
+| Backend | C#, .NET 9/10, ASP.NET Core Web API, EF Core, ASP.NET Core Identity, JWT, OpenAPI |
+| Databases | PostgreSQL, SQL Server, SQLite, data migration, backup & restore |
+| Testing & DevOps | xUnit, integration tests, Docker, Docker Compose, GitHub Actions |
+| Desktop & Mobile | Flutter, Dart, WPF, Windows services, offline-first sync |
+| Practice | Clean / layered architecture, Git, Postman, Jira, Agile/Scrum |
 
 ## Experience
 
-**Freelance Flutter Developer** (Self-Employed, 2023 - 2026)
+**Founder & Software Developer, NovIQ Software** (Cairo, 2024 – present)
+POS, accounting and ERP systems for retail shops and a manufacturer, from requirements to installation and support.
 
-Built UI and features for clients across multiple domains, turning requirements into clean Flutter interfaces. Extended and maintained existing Flutter projects with new features, bug fixes, and screen adaptations.
+**Freelance Software Developer** (Remote, Nov 2023 – present)
+Library Cashier POS and features and fixes for client Flutter apps.
 
-**Flutter Development Diploma** (Route IT Training Center, Jan 2026 - May 2026)
-
-Delivered 3 production-like apps (e-commerce, e-learning, news aggregator) in an Agile workflow. Top Achiever, Certificate of Achievement for Outstanding Performance (Apr 2026).
-
-## Also
-
-I also work with Java 17 and Spring Boot. See [task-manager-jwt-api](https://github.com/GergesFaiz/task-manager-jwt-api): a secure REST API with JWT, MySQL/PostgreSQL, MongoDB audit logs, Docker, and GitHub Actions CI/CD.
-
-## Contact
-
-Email: gergesfaiz3@gmail.com | LinkedIn: linkedin.com/in/gerges-faiz-4133431b5
+**Flutter Development Diploma, Route IT Training Center** (completed April 2026, Top Achiever)

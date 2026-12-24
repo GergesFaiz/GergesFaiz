@@ -42,7 +42,7 @@ Code for these is private; I'm happy to walk through the architecture in an inte
 
 ## Experience
 
-**Founder & Software Developer, NovIQ Software** (Cairo, 2024 – present)
+**Founder & Software Developer, NovIQ Software** (Cairo, January 2026 – present)
 POS, accounting and ERP systems for retail shops and a manufacturer, from requirements to installation and support.
 
 **Freelance Software Developer** (Remote, Nov 2023 – present)
